@@ -1,0 +1,30 @@
+/* 5 Genuinely Distinct Portfolio Template Layouts */
+
+/* 1. Minimal Developer */
+.tpl-minimal-developer .hero-title { font-size: clamp(1.9rem, 3.4vw, 2.75rem); }
+.tpl-minimal-developer .tag { font-family: var(--font-mono); }
+
+/* 2. Creative Designer */
+.tpl-creative-designer .hero-block { grid-template-columns: 1fr 1.1fr; }
+.tpl-creative-designer .asymmetric-gallery { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.5rem; }
+.tpl-creative-designer .asymmetric-gallery figure { margin: 0; padding: 0; overflow: hidden; }
+@media (max-width: 768px) { .tpl-creative-designer .asymmetric-gallery { grid-template-columns: 1fr; } }
+
+/* 3. Professional Freelancer */
+.tpl-professional-freelancer .hero-block { grid-template-columns: 1fr; text-align: center; }
+.tpl-professional-freelancer .hero-subtitle { margin-left: auto; margin-right: auto; }
+.tpl-professional-freelancer .hero-actions { justify-content: center; }
+.tpl-professional-freelancer .hero-media { display: none; }
+
+/* 4. Photography Portfolio */
+.tpl-photography-portfolio .photo-hero { padding: 2rem 0 2.5rem; }
+.tpl-photography-portfolio .masonry-grid { columns: 3 280px; column-gap: 1.25rem; }
+.tpl-photography-portfolio .masonry-card { break-inside: avoid; display: block; margin-bottom: 1.25rem; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
+.tpl-photography-portfolio .masonry-caption { padding: 0.75rem 1rem; display: flex; justify-content: space-between; font-size: 0.88rem; }
+
+/* 5. Personal Blog & Portfolio */
+.tpl-personal-blog-portfolio .blog-first-layout { display: grid; grid-template-columns: 1.5fr 0.85fr; gap: 3rem; align-items: start; }
+.tpl-personal-blog-portfolio .compact-bio-bar { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+.tpl-personal-blog-portfolio .avatar-sm { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.tpl-personal-blog-portfolio .essay-feed, .tpl-personal-blog-portfolio .sidebar-project-list { display: grid; gap: 1rem; }
+@media (max-width: 900px) { .tpl-personal-blog-portfolio .blog-first-layout { grid-template-columns: 1fr; } }

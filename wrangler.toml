@@ -1,0 +1,7 @@
+name = "sakxu-portfolio-cms"
+main = "adapters/cloudflare-worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Set API_BACKEND_URL in Cloudflare Dashboard or via `wrangler secret put API_BACKEND_URL`
+# Example: API_BACKEND_URL = "https://your-api.onrender.com"

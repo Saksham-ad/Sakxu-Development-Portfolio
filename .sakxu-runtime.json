@@ -1,0 +1,6 @@
+{
+  "mongodbUri": "mongodb+srv://shrensha12_db_user:fxLpTv4tPrDjUok5@cluster0.iyhacwu.mongodb.net/",
+  "mongodbDbName": "sakxu_portfolio",
+  "appUrl": "http://localhost:3000",
+  "updatedAt": "2026-12-11T16:02:20.985Z"
+}

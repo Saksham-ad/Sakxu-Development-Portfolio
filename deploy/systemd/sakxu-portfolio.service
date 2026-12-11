@@ -1,0 +1,15 @@
+[Unit]
+Description=Sakxu Portfolio & CMS
+After=network.target mongod.service
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/var/www/sakxu-portfolio
+ExecStart=/usr/bin/node src/server.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

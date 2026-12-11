@@ -1,0 +1,38 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      APP_URL: http://localhost:3000
+      MONGODB_URI: mongodb://mongo:27017
+      MONGODB_DB_NAME: sakxu_portfolio
+      REDIS_URL: redis://redis:6379
+      STORAGE_PROVIDER: local
+      SESSION_SECRET: ${SESSION_SECRET:-change-me-session-secret}
+      CSRF_SECRET: ${CSRF_SECRET:-change-me-csrf-secret}
+      SETUP_SECRET: ${SETUP_SECRET:-}
+    volumes:
+      - uploads_data:/app/uploads
+    depends_on:
+      - mongo
+      - redis
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:7
+    volumes:
+      - mongo_data:/data/db
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+
+volumes:
+  mongo_data:
+  uploads_data:
